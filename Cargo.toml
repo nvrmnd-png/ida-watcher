@@ -1,0 +1,11 @@
+[package]
+name = "ida-rpc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.6", features = ["derive"] }
+discord-rich-presence = "1.1.0"
+goblin = "0.10.7"
+sysinfo = "0.39.6"
+tokio = { version = "1.53.1", features = ["full"] }
